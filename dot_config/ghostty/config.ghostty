@@ -3,6 +3,7 @@ theme = "0x96f"
 
 # クイックターミナルの設定
 quick-terminal-position = top
+quick-terminal-size = 80%,95%
 quick-terminal-screen = main
 quick-terminal-animation-duration = 0.2
 quick-terminal-autohide = true
