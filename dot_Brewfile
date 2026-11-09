@@ -1,3 +1,5 @@
+tap "yumemi/tap" # 社内tap。gh auth login と brew trust yumemi/tap が必要
+
 brew "git"
 brew "gh"
 brew "ghq"
@@ -44,6 +46,7 @@ cask "nani"
 cask "deepl"
 cask "hiddenbar"
 cask "monitorcontrol"
+cask "yumemi/tap/rhythmik"
 
 mas "RunCatNeo", id: 6757801838
 mas "Magnet", id: 441258766
