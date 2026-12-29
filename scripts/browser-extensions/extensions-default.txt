@@ -1,4 +1,4 @@
-# arc 拡張 ID（プロファイル: Default）
+# 拡張 ID（デフォルトの拡張リスト）
 # open-extensions.sh でストアページを順に開く
 
 aeblfdkhhhdcdjpifhhbdiojplfjncoa

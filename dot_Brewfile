@@ -13,7 +13,6 @@ brew "cloudflared"
 
 cask "1password"
 cask "karabiner-elements"
-cask "arc"
 cask "thebrowsercompany-dia"
 cask "google-chrome"
 # cask "firefox"
