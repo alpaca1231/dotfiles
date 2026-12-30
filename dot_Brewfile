@@ -44,6 +44,7 @@ cask "nani"
 cask "deepl"
 cask "hiddenbar"
 cask "monitorcontrol"
+cask "homebrew-app"
 
 mas "RunCatNeo", id: 6757801838
 mas "Magnet", id: 441258766
