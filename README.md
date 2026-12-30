@@ -59,4 +59,3 @@ chezmoi update
 - [HHKB Studio キーマップ変更ツール](https://happyhackingkb.com/jp/download/) — 設定は本体に記録
 - [safe-chain](https://github.com/AikidoSec/safe-chain#installation) — 公式スクリプトからインストール（推奨）
 - [Paco](https://paco.tools/ja) — 公式サイトからインストール
-- [NotchNook Pro](https://getnotchnook.com/ja/) — 公式サイトからインストール

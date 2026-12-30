@@ -1,4 +1,5 @@
 tap "stablyai/orca"
+tap "getnotchnook/v2"
 
 brew "git"
 brew "gh"
@@ -45,6 +46,7 @@ cask "deepl"
 cask "hiddenbar"
 cask "monitorcontrol"
 cask "homebrew-app"
+cask "getnotchnook/v2/notchnook-v2"
 
 mas "RunCatNeo", id: 6757801838
 mas "Magnet", id: 441258766
