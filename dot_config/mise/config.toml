@@ -5,7 +5,6 @@ bun = "latest"
 "npm:@antfu/ni" = "latest"
 "npm:difit" = "latest"
 "npm:vercel" = "latest"
-"npm:safe-chain" = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]

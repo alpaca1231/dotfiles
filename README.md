@@ -44,7 +44,7 @@ chezmoi update
 | `dot_gitconfig.tmpl`                       | Git グローバル設定（1Password SSH 署名）                                                                       |
 | `dot_Brewfile`                             | Homebrew Bundle（brew / cask / mas）                                                                           |
 | `dot_zprofile`                             | Zsh ログイン時の初期化                                                                                         |
-| `dot_zshrc` / `dot_zsh.d/`                 | Zsh 設定（alias, git, completions, history, options, path）                                                    |
+| `create_dot_zshrc` / `dot_zsh.d/`          | Zsh 設定（alias, git, completions, history, options, path）。`.zshrc` は初回のみ作成                           |
 | `dot_config/`                              | starship, mise, gh, karabiner, nvim, raycast                                                                   |
 | `Library/Application Support/Cursor/User/` | Cursor の settings / keybindings / snippets                                                                    |
 | `scripts/cursor-extensions/`               | Cursor 拡張機能の手動エクスポート・インポート（[詳細](scripts/cursor-extensions/README.md)）                   |
@@ -54,6 +54,7 @@ chezmoi update
 
 ## dotfiles で管理されていないツール
 
-- [KensingtonWorks](https://www.kensington.com/ja-jp/software/kensingtonworks/) — 設定ファイルは Google Drive 経由で取得
+- [KensingtonWorks](https://www.kensington.com/ja-jp/software/kensingtonworks/) — 設定は Google Drive 経由で取得
 - [HHKB キーマップ変更ツール](https://happyhackingkb.com/jp/download/) — 設定は本体に記録
 - [HHKB Studio キーマップ変更ツール](https://happyhackingkb.com/jp/download/) — 設定は本体に記録
+- [safe-chain](https://github.com/AikidoSec/safe-chain#installation) — 公式スクリプトからインストール（推奨）
