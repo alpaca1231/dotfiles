@@ -11,6 +11,7 @@
   "update.showReleaseNotes": false, // リリースノートを表示しない
   "cursor.terminal.usePreviewBox": true, // ターミナルでプレビューボックスを使用する
   "cursor.composer.shouldChimeAfterChatFinishes": true, // チャット終了後に通知音を鳴らす
+  "cursor.composer.queueMessageDefaultBehavior": "steer", // エージェント実行中に送ったメッセージを、キューに溜めずに実行中のエージェントへ割り込ませる
   "cursor.windowSwitcher.sidebarHoverCollapsed": true, // サイドバーが折りたたまれた状態でウィンドウスイッチャーのホバー表示を有効にする
   "cursor.cpp.disabledLanguages": [], // デフォルトで指定されている markdown 等でもCursor Tabを有効にする
 
