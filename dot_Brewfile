@@ -15,13 +15,12 @@ brew "cloudflared"
 
 cask "1password"
 cask "karabiner-elements"
-# cask "arc" # ACNではインストール不可
 # cask "thebrowsercompany-dia" # ACNではインストール不可
 cask "google-chrome"
 # cask "firefox"
 cask "finicky"
-cask "cursor"
-cask "cursor-cli"
+cask "grok-build-app"
+cask "grok-build"
 # cask "visual-studio-code"
 cask "ghostty"
 cask "orca"
@@ -50,5 +49,4 @@ cask "yumemi/tap/rhythmik"
 
 mas "RunCatNeo", id: 6757801838
 mas "Magnet", id: 441258766
-mas "Paste", id: 967805235
 mas "Klack", id: 6446206067
